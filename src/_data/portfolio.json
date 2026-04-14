@@ -1,0 +1,75 @@
+{
+  "personal": {
+    "name": "Shaik Ishaq",
+    "role": "Software Developer",
+    "phone": "+91 9014219629",
+    "email": "shaikishaq401@gmail.com",
+    "address": "GaniAtukuru, Krishna, Andhra Pradesh",
+    "portfolio": "www.ishaq.vercel.app"
+  },
+  "experience": [
+    {
+      "title": "MERN STACK",
+      "bullets": [
+        "Developed and maintained applications using the MERN stack (MongoDB, Express.js, React, Node.js), enhancing scalability and performance.",
+        "Implemented advanced state management solutions with Next.js, Redux, and Zustand to streamline complex application state and improve user experience.",
+        "Optimized backend systems for scalability by integrating Redis for efficient data caching and session management."
+      ]
+    },
+    {
+      "title": "AI AUTOMATION",
+      "bullets": [
+        "Developed automated workflows using tools like n8n to streamline processes and enhance efficiency in application development.",
+        "Leveraged AI tools such as Claude Code, Antigravity, and Codex to design and build scalable applications, ensuring robust performance and adaptability."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "DVR & HS MIC COLLEGE OF TECHNOLOGY",
+      "years": "2023-2027",
+      "degree": "Bachelor's of Technology in Information Technology",
+      "details": [
+        "GPA: 8.0",
+        "Tech Lead in Algorand"
+      ]
+    },
+    {
+      "institution": "SRI AKSHARA JUNIOR COLLEGE",
+      "years": "2020-2022",
+      "details": [
+        "GPA: 7.3"
+      ]
+    },
+    {
+      "institution": "USHODAYA HIGH SCHOOL",
+      "years": "2019-2020",
+      "details": [
+        "GPA: 9.6"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "E-Commerce Site",
+      "tech": "Using React, Node.js, MongoDB",
+      "details": "Stripe, Razorpay, Multi Admin Panel"
+    },
+    {
+      "title": "Automation Tool",
+      "tech": "Using Next.js, N8n(web)",
+      "details": "React Native, N8n(MobileApp)"
+    },
+    {
+      "title": "Bus Tracker Mobile App",
+      "tech": "Using Kotlin, Firebase",
+      "details": "Without IoT Device only by SmartPhone"
+    }
+  ],
+  "achievements": [
+    "1st Place in Code Spark Coding Contest at Amrita Sai College",
+    "1st Place in IoT Project Expo at Andhra Loyola College",
+    "2nd Place in IoT Project Competition at MIC College of Technology",
+    "Participant in Blockchain Hackathon (RISEIN & ICP)"
+  ]
+}
